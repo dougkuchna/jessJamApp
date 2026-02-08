@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme -->
+    <style name="Base.Theme.JessJamManager" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/jam_green_500</item>
+        <item name="colorPrimaryVariant">@color/jam_green_700</item>
+        <item name="colorSecondary">@color/jelly_green_200</item>
+        <item name="colorSecondaryVariant">@color/jelly_green_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+    </style>
+
+    <style name="Theme.JessJamManager" parent="Base.Theme.JessJamManager" />
+</resources>

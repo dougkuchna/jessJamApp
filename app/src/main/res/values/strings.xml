@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">JessJamManager</string>
+    
+    <!-- Activity titles -->
+    <string name="add_recipe">Add Jam/Jelly</string>
+    <string name="edit_recipe">Edit Jam/Jelly</string>
+    <string name="recipe_details">Jam/Jelly Details</string>
+    
+    <!-- Form fields -->
+    <string name="recipe_title">Jam/Jelly Title</string>
+    <string name="category">Category (e.g., Jam, Jelly, Marmalade, Conserve)</string>
+    <string name="ingredients">Ingredients (one per line)</string>
+    <string name="instructions">Instructions</string>
+    <string name="prep_time">Prep Time</string>
+    <string name="cook_time">Cook Time</string>
+    <string name="servings">Servings/Yield</string>
+    
+    <!-- Buttons -->
+    <string name="save_recipe">Save Jam/Jelly</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    
+    <!-- Search and sorting -->
+    <string name="search_recipes">Search jams &amp; jellies…</string>
+    <string name="sort_by_date">Date Added</string>
+    <string name="sort_by_name">Name (A-Z)</string>
+    <string name="sort_by_category">Category</string>
+    <string name="sort_by_time">Cook Time</string>
+    
+    <!-- Messages -->
+    <string name="no_recipes">No jams or jellies yet. Tap + to add one!</string>
+    <string name="delete_recipe">Delete Jam/Jelly</string>
+    <string name="delete_confirmation">Are you sure you want to delete this jam/jelly?</string>
+    <string name="recipe_deleted">Jam/Jelly deleted</string>
+    <string name="recipe_saved">Jam/Jelly saved</string>
+    <string name="error_loading">Error loading jams/jellies</string>
+    <string name="error_saving">Error saving jam/jelly</string>
+    <string name="error_deleting">Error deleting jam/jelly</string>
+    <string name="field_required">This field is required</string>
+    
+    <!-- Dialog -->
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+</resources>
